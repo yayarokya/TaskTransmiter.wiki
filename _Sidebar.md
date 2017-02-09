@@ -1,3 +1,3 @@
 **Customer bar**
 
-[Google?](http://google.com)
+[Google?](https://google.com)
